@@ -136,7 +136,7 @@ The repository also includes NumPy `.npy` files used for persistence and image-a
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Jawad-Kourejo/numpy-notes-notebook.git
 cd NUMPY
 ```
 
